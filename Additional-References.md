@@ -1,0 +1,11 @@
+1) [How to use pic microcontroller timers as a interrupt](http://microcontrollerslab.com/how-use-pic-microcontroller-timers-interrupt/)
+2) [PIC16f877a Timer](https://www.exploreembedded.com/wiki/PIC16f877a_Timer)
+3) [PIC PWM Calculator & Code Generator ](http://www.micro-examples.com/public/microex-navig/doc/097-pwm-calculator.html)
+4) [Generating PWM using PIC Microcontroller with MPLAB and XC8](https://circuitdigest.com/microcontroller-projects/pic-microcontroller-pic16f877a-pwm-tutorial)
+5) [Wireless infrared data transmission from the PIC18F4620](https://robosumo.wordpress.com/2012/03/21/wireless-infrared-data-transmission-from-the-pic18f4620/)
+6) [PIC ADC (Analog to Digital Conversion)](https://www.teachmemicro.com/pic-adc/)
+7) [Timers and Counters](http://embedded-lab.com/blog/timers-and-counters/)
+8) [Infrared Communications
+for Atmel Mega644/1284 microcontrollers](https://people.ece.cornell.edu/land/courses/ece4760/IR_comm/index.html)
+9) [PIC12F683 Datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/41211D_.pdf)
+10) [AN879 Using the Microchip Ultra Low-Power Wake-Up Module](http://ww1.microchip.com/downloads/en/AppNotes/00879D.pdf)
